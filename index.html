@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d0c15">
-  <title>�곗＜ �앸같</title>
+  <title>우주 택배</title>
   <style>
     :root {
       color-scheme: dark;
@@ -289,11 +289,11 @@
   <header class="topbar">
     <div class="frame">
       <div class="brand">
-        <span class="brand-mark" aria-hidden="true"></span> �곗＜ �앸같
+        <span class="brand-mark" aria-hidden="true"></span> 우주 택배
       </div>
       <div class="top-actions">
         <button id="help-open" class="text-button" type="button">
-          <span class="help-mark" aria-hidden="true">?</span> 議곗옉踰�
+          <span class="help-mark" aria-hidden="true">?</span> 조작법
         </button>
       </div>
     </div>
@@ -302,60 +302,60 @@
     <section id="landing" aria-labelledby="hero-title">
       <div class="hero">
         <div class="hero-copy">
-          <p class="mission">�ㅻ뒛�� �꾨Т</p>
-          <h1 id="hero-title">���섍퀎<span>湲닿툒 諛곗넚</span></h1>
-          <p class="hero-description">�댁꽍�� �쇳빐 60珥� �덉뿉<br>�ㅼ꽢 �뺢굅�μ뿉 �붾Ъ�� 諛곕떖�섏꽭��.</p>
+          <p class="mission">오늘의 임무</p>
+          <h1 id="hero-title">은하계<span>긴급 배송</span></h1>
+          <p class="hero-description">운석을 피해 60초 안에<br>다섯 정거장에 화물을 배달하세요.</p>
           <div class="hero-actions">
-            <button id="start" class="primary" type="button"><span class="play-icon" aria-hidden="true"></span> 鍮꾪뻾 �쒖옉</button>
+            <button id="start" class="primary" type="button"><span class="play-icon" aria-hidden="true"></span> 비행 시작</button>
             <kbd aria-hidden="true">ENTER</kbd>
           </div>
         </div>
       </div>
       <section class="briefing" aria-labelledby="briefing-title">
-        <h2 id="briefing-title">�꾨Т 釉뚮━��</h2>
+        <h2 id="briefing-title">임무 브리핑</h2>
         <dl class="cards">
           <div class="card">
-            <dt><span class="card-icon clock-icon" aria-hidden="true"></span><span class="card-label">�쒗븳 �쒓컙</span></dt>
-            <dd>60珥�</dd>
+            <dt><span class="card-icon clock-icon" aria-hidden="true"></span><span class="card-label">제한 시간</span></dt>
+            <dd>60초</dd>
           </div>
           <div class="card">
-            <dt><span class="card-icon cargo-icon" aria-hidden="true"></span><span class="card-label">諛곗넚 紐⑺몴</span></dt>
-            <dd>5媛� �뺢굅��</dd>
+            <dt><span class="card-icon cargo-icon" aria-hidden="true"></span><span class="card-label">배송 목표</span></dt>
+            <dd>5개 정거장</dd>
           </div>
           <div class="card">
-            <dt><span class="card-icon hull-icon" aria-hidden="true"></span><span class="card-label">�좎껜 �닿뎄��</span></dt>
-            <dd>異⑸룎 3��</dd>
+            <dt><span class="card-icon hull-icon" aria-hidden="true"></span><span class="card-label">선체 내구도</span></dt>
+            <dd>충돌 3회</dd>
           </div>
         </dl>
       </section>
       <footer class="landing-footer">
-        <div>媛쒖씤 理쒓퀬 湲곕줉 <strong id="best">湲곕줉 �놁쓬</strong></div>
+        <div>개인 최고 기록 <strong id="best">기록 없음</strong></div>
         <div class="keyboard-hint" aria-hidden="true">
-          <span>�대룞</span><kbd>��</kbd><kbd>��</kbd><kbd>��</kbd><kbd>��</kbd>
+          <span>이동</span><kbd>↑</kbd><kbd>←</kbd><kbd>↓</kbd><kbd>→</kbd>
         </div>
-        <div class="touch-hint">�곗튂濡� �대룞</div>
+        <div class="touch-hint">터치로 이동</div>
       </footer>
     </section>
     <section id="game" class="game-shell" aria-labelledby="game-title" hidden>
       <div class="game-toolbar">
-        <h2 id="game-title">湲닿툒 諛곗넚 吏꾪뻾 以�</h2>
+        <h2 id="game-title">긴급 배송 진행 중</h2>
         <dl class="hud">
-          <div><dt>�⑥� �쒓컙</dt><dd id="time">60珥�</dd></div>
-          <div><dt>諛곕떖</dt><dd id="deliveries">0 / 5</dd></div>
-          <div><dt>�닿뎄��</dt><dd id="hull">3 / 3</dd></div>
+          <div><dt>남은 시간</dt><dd id="time">60초</dd></div>
+          <div><dt>배달</dt><dd id="deliveries">0 / 5</dd></div>
+          <div><dt>내구도</dt><dd id="hull">3 / 3</dd></div>
         </dl>
-        <button id="pause" class="text-button pause-button" type="button">�쇱떆�뺤�</button>
+        <button id="pause" class="text-button pause-button" type="button">일시정지</button>
       </div>
       <div class="playfield">
-        <canvas id="field" aria-label="�곗＜ 鍮꾪뻾 援ъ뿭" aria-describedby="target" tabindex="0"></canvas>
+        <canvas id="field" aria-label="우주 비행 구역" aria-describedby="target" tabindex="0"></canvas>
       </div>
       <div class="game-footer">
-        <span id="target" role="status">紐⑺몴 쨌 1踰� �뺢굅��</span>
+        <span id="target" role="status">목표 · 1번 정거장</span>
         <div class="flight-controls">
-          <span class="desktop-hint">諛⑺뼢�ㅻ줈 �대룞 쨌 Esc濡� �쇱떆�뺤�</span>
-          <span class="touch-hint">�곗튂濡� �대룞</span>
+          <span class="desktop-hint">방향키로 이동 · Esc로 일시정지</span>
+          <span class="touch-hint">터치로 이동</span>
           <button id="boost" class="boost-button" type="button" aria-keyshortcuts="Space">
-            <span id="boost-label">遺��ㅽ꽣</span><kbd aria-hidden="true">SPACE</kbd>
+            <span id="boost-label">부스터</span><kbd aria-hidden="true">SPACE</kbd>
             <span id="boost-count" class="boost-count">2 / 2</span>
           </button>
         </div>
@@ -363,28 +363,28 @@
     </section>
   </main>
   <dialog id="help" aria-labelledby="help-title">
-    <h2 id="help-title">議곗옉踰�</h2>
+    <h2 id="help-title">조작법</h2>
     <ul>
-      <li>PC�먯꽌�� 諛⑺뼢�ㅻ줈, 紐⑤컮�쇱뿉�쒕뒗 �곗튂�� 諛⑺뼢�쇰줈 �대룞�섏꽭��.</li>
-      <li>�ㅽ럹�댁뒪諛� �먮뒗 �붾㈃�� 遺��ㅽ꽣 踰꾪듉�� �꾨Ⅴ硫� 0.8珥� �숈븞 �대룞 �띾룄媛� 1.8諛곌� �⑸땲��. �� �먯뿉 �� 踰� �� �� �덉뼱��.</li>
-      <li>蹂대씪�� 留곸쑝濡� �쒖떆�� �뺢굅�μ뿉 �우쑝硫� �먮룞�쇰줈 諛곕떖�⑸땲��.</li>
-      <li>60珥� �덉뿉 �ㅼ꽢 怨녹뿉 諛곕떖�섏꽭��. �댁꽍�� �� 踰� 遺��ろ엳硫� 鍮꾪뻾�� 醫낅즺�⑸땲��.</li>
+      <li>PC에서는 방향키로, 모바일에서는 터치한 방향으로 이동하세요.</li>
+      <li>스페이스바 또는 화면의 부스터 버튼을 누르면 0.8초 동안 이동 속도가 1.8배가 됩니다. 한 판에 두 번 쓸 수 있어요.</li>
+      <li>보라색 링으로 표시된 정거장에 닿으면 자동으로 배달됩니다.</li>
+      <li>60초 안에 다섯 곳에 배달하세요. 운석에 세 번 부딪히면 비행이 종료됩니다.</li>
     </ul>
-    <button id="help-close" class="primary" type="button" autofocus>�뺤씤</button>
+    <button id="help-close" class="primary" type="button" autofocus>확인</button>
   </dialog>
   <dialog id="pause-dialog" aria-labelledby="pause-title">
-    <h2 id="pause-title">鍮꾪뻾 �쇱떆�뺤�</h2>
+    <h2 id="pause-title">비행 일시정지</h2>
     <div class="dialog-actions">
-      <button id="resume" class="primary" type="button" autofocus>鍮꾪뻾 怨꾩냽</button>
-      <button id="pause-home" class="secondary" type="button">�쒖옉 �붾㈃</button>
+      <button id="resume" class="primary" type="button" autofocus>비행 계속</button>
+      <button id="pause-home" class="secondary" type="button">시작 화면</button>
     </div>
   </dialog>
   <dialog id="result" aria-labelledby="result-title">
     <h2 id="result-title"></h2>
     <p id="result-summary"></p>
     <div class="dialog-actions">
-      <button id="retry" class="primary" type="button" autofocus>�ㅼ떆 鍮꾪뻾</button>
-      <button id="result-home" class="secondary" type="button">�쒖옉 �붾㈃</button>
+      <button id="retry" class="primary" type="button" autofocus>다시 비행</button>
+      <button id="result-home" class="secondary" type="button">시작 화면</button>
     </div>
   </dialog>
   <script>
@@ -448,7 +448,7 @@ try {
 }
 
 function showBest() {
-  bestDisplay.textContent = best ? `${best} / ${waypoints.length} 嫄�` : "湲곕줉 �놁쓬";
+  bestDisplay.textContent = best ? `${best} / ${waypoints.length} 건` : "기록 없음";
 }
 
 function sizeField() {
@@ -470,7 +470,7 @@ function sizeField() {
 
 function updateHud() {
   const seconds = Math.max(0, Math.ceil(missionLength - game.elapsed));
-  const timeLabel = `${seconds}珥�`;
+  const timeLabel = `${seconds}초`;
   if (timeDisplay.textContent !== timeLabel) timeDisplay.textContent = timeLabel;
   timeDisplay.classList.toggle("urgent", seconds <= 10);
   const score = `${game.delivered} / ${waypoints.length}`;
@@ -478,11 +478,11 @@ function updateHud() {
   const hull = `${game.hull} / ${maxHull}`;
   if (hullDisplay.textContent !== hull) hullDisplay.textContent = hull;
   const goal = game.delivered === waypoints.length
-    ? "紐⑤뱺 �뺢굅�μ뿉 諛곕떖 �꾨즺"
-    : `紐⑺몴 쨌 ${game.delivered + 1}踰� �뺢굅��`;
+    ? "모든 정거장에 배달 완료"
+    : `목표 · ${game.delivered + 1}번 정거장`;
   if (targetDisplay.textContent !== goal) targetDisplay.textContent = goal;
   const active = isBoosting();
-  const boostName = active ? "媛��� 以�" : "遺��ㅽ꽣";
+  const boostName = active ? "가속 중" : "부스터";
   const charges = `${game.boosts} / ${maxBoosts}`;
   if (boostLabel.textContent !== boostName) boostLabel.textContent = boostName;
   if (boostCount.textContent !== charges) boostCount.textContent = charges;
@@ -563,7 +563,7 @@ function finish(title) {
   phase = "finished";
   document.querySelector("#result-title").textContent = title;
   document.querySelector("#result-summary").textContent =
-    `${waypoints.length}媛� �뺢굅�� 以� ${game.delivered}怨녹뿉 諛곕떖�덉뼱��.`;
+    `${waypoints.length}개 정거장 중 ${game.delivered}곳에 배달했어요.`;
   result.showModal();
 }
 
@@ -604,7 +604,7 @@ function tick(now) {
   lastFrame = now;
   game.elapsed = Math.min(missionLength, game.elapsed + delta);
   if (game.elapsed >= missionLength) {
-    finish("鍮꾪뻾 �쒓컙�� �앸궗�댁슂");
+    finish("비행 시간이 끝났어요");
     return;
   }
   moveShip(Math.min(delta, 0.04));
@@ -617,7 +617,7 @@ function tick(now) {
       try { localStorage.setItem(recordKey, String(best)); } catch { /* Session record stays available. */ }
     }
     if (game.delivered === waypoints.length) {
-      finish("�꾨Т �꾨즺!");
+      finish("임무 완료!");
       return;
     }
   }
@@ -628,7 +628,7 @@ function tick(now) {
     game.hull -= 1;
     game.hitUntil = game.elapsed + 1.45;
     if (!game.hull) {
-      finish("�좎껜 �닿뎄�꾧� �뚯쭊�먯뼱��");
+      finish("선체 내구도가 소진됐어요");
       return;
     }
   }
@@ -697,7 +697,7 @@ function drawStations() {
     ctx.fillStyle = color;
     ctx.textAlign = "center";
     ctx.textBaseline = "middle";
-    ctx.fillText(done ? "��" : String(index + 1), x, y);
+    ctx.fillText(done ? "✓" : String(index + 1), x, y);
   }
 }
 
